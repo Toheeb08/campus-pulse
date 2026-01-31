@@ -1,0 +1,7 @@
+{
+  "name": "CampusPulse Nigeria",
+  "description": "A fully automated, high-performance Nigerian school news platform utilizing Gemini's Search Grounding to deliver verified updates on JAMB, ASUU, Post-UTME, and university news.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
